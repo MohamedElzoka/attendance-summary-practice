@@ -1,0 +1,12 @@
+student_id,date,status
+S01,2026-03-02,present
+S01,2026-03-04,absent
+S01,2026-03-04,absent
+S01,2026-03-06,late
+S02,2026-03-02,Present
+S02,2026-03-04,absent
+S02,2026-03-06,absent
+S03,2026-03-02,present
+S03,2026-03-04,absent
+S03,2026-03-06,late
+S03,2026-03-09,present
