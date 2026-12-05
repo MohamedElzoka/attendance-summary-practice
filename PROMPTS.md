@@ -1,8 +1,7 @@
 # Prompts used
 
-These are the actual prompts given to the AI coding assistant while building
-this module, in order. The assistant used was an LLM chat assistant (see the
-critique for why this does not say "GitHub Copilot").
+These are the actual prompts given to GitHub Copilot (through its chat)
+while building this module, in order.
 
 1. > Here is a specification for a small Python module: it reads a CSV file of
    > attendance records (student_id, date, status) and prints a per-student
