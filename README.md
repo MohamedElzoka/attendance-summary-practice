@@ -4,7 +4,7 @@ A small Python module for a teaching assistant's grading admin: it reads a CSV
 export of class attendance and prints a per-student summary with attendance
 rates and a below-threshold warning flag.
 
-Built as an exercise in AI-assisted coding: an AI coding assistant generated
+Built as an exercise in AI-assisted coding: GitHub Copilot generated
 the module from a short specification, and the generated code was then tested
 and critiqued. The specification, the critique of the generated code, and the
 prompts used are in `SPEC_AND_CRITIQUE.md` and `PROMPTS.md`.
